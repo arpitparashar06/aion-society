@@ -16,6 +16,8 @@ Advance independently when your local gate passes. Use contract fixtures for par
 
 ## Phase 2 · Build the restricted worker
 
+**Gate evidence.** Passed on 2026-12-12. Four live Docker cases in `python -m pytest -p no:cacheprovider -q tests/test_worker.py` verified non-root execution, read-only root, loopback-only networking, cgroup limits, tmpfs exhaustion, bounded log capture, exit 7 and timeout exit 137. Container lookup after every case was empty.
+
 **Prerequisites.** Your Phase 1 local gate passed.
 
 **Build.** Register versioned trusted plugins, validate startup health, launch non-root isolated workspaces with time, network, disk, CPU and memory limits. Capture bounded logs.

@@ -22,6 +22,8 @@ The initial entries were recorded by Codex on 2026-12-09. â€œPlanning baselineâ€
 
 | D006 | 2026-12-12 | Codex, Haragam Phase 1 | Adopted | Bind the kernel grant to the canonical request digest, permission, reservation and expiry. Exclude attempt number from the digest so a retry retains its operation identity. | [Phase evidence](implementation-haragam.md). |
 
+| D007 | 2026-12-12 | Codex, Haragam Phase 2 | Adopted | Resolve the trusted local Alpine image to its immutable image ID at registry startup. Reviewed shell programs are installed by the application and receive scoped artifact bytes on stdin. The local worker ceiling is 0.5 CPU, 64 MiB memory and a 1 MiB workspace. | [Phase evidence](implementation-haragam.md). |
+
 ## Decisions still needed
 
 | Decision | Owner | Needed by | Evidence to capture when decided |
