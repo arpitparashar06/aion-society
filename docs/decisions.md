@@ -19,10 +19,9 @@ The initial entries were recorded by Codex on 2026-12-09. â€œPlanning baselineâ€
 | D003 | 2026-12-09 | Architecture and team division | Planning baseline | Use one modular Python backend, typed async interfaces, SQLite WAL and versioned local artifacts. This supports a single-node demo and preserves subsystem boundaries. | [Deployment and ownership](technical.md#deployment-and-ownership). |
 | D004 | 2026-12-09 | Architecture and release plan | Planning baseline | Deliver one bounded paper reproduction and one coding fixture. The paper tests evidence-backed execution and the coding fixture tests reuse of the kernel. | [Release scope](idea.md). |
 | D005 | 2026-12-09 | Project owner | Adopted | Keep person and agent decisions in this file and document data movement in a separate flow reference. | [Project data flow](flow.md). |
-
 | D006 | 2026-12-12 | Codex, Haragam Phase 1 | Adopted | Bind the kernel grant to the canonical request digest, permission, reservation and expiry. Exclude attempt number from the digest so a retry retains its operation identity. | [Phase evidence](implementation-haragam.md). |
-
 | D007 | 2026-12-12 | Codex, Haragam Phase 2 | Adopted | Resolve the trusted local Alpine image to its immutable image ID at registry startup. Reviewed shell programs are installed by the application and receive scoped artifact bytes on stdin. The local worker ceiling is 0.5 CPU, 64 MiB memory and a 1 MiB workspace. | [Phase evidence](implementation-haragam.md). |
+| D008 | 2026-12-12 | Codex, Haragam Phase 3 | Adopted | Use a SQLite operation claim before execution and retain uncertain claims for reconciliation. Select Anscombeâ€™s four x means as the first CPU paper fixture, with a versioned input and exact arithmetic. | [Phase evidence](implementation-haragam.md). |
 
 ## Decisions still needed
 
@@ -30,7 +29,6 @@ The initial entries were recorded by Codex on 2026-12-09. â€œPlanning baselineâ€
 |---|---|---|---|
 | Deployment environment and numeric resource/spending limits | Arpit | Phase 2 | Worker environment, units, caps and budget-exhaustion fixture. |
 | Native model provider and model ID | Ansh with Arpit | First live model call | Model capability, availability and cost assumptions. Record credential availability only. |
-| Paper, claim and dataset | Haragam with Bhumi | Phase 3 | Source locator, authorized dataset version, expected metric, tolerance, treatment of missing evidence and rerun command. |
 | Benchmark workloads and quality criteria | Arpit with Ansh and Haragam | Before collecting benchmark measurements | Versioned fixtures, quality rubric and agreed comparison conditions. |
 
 When an open item closes, append its decision to the log and replace the open item with a reference to that entry.

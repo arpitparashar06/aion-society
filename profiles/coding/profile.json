@@ -1,0 +1,10 @@
+{
+  "id": "coding",
+  "version": "1",
+  "tasks": [
+    {"id": "implement", "role": "implementer", "dependencies": [], "output": "reviewed source reference"},
+    {"id": "check", "role": "verifier", "dependencies": ["implement"], "capability": "coding.check", "criterion": "two nonempty records produce 2"}
+  ],
+  "allowed_tools": ["coding.check"],
+  "budget": {"tool_calls_per_operation": 1, "worker_seconds": 5}
+}

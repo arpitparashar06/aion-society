@@ -28,6 +28,8 @@ Advance independently when your local gate passes. Use contract fixtures for par
 
 ## Phase 3 · Ship the coding profile
 
+**Gate evidence.** Passed on 2026-12-12. The live coding fixture produced the expected two-record result. Denial launched zero executions. Reopening the SQLite file and retrying returned the identical receipt with a single worker invocation overall. The [paper protocol](../profiles/paper/protocol.md) pins the source, scoped input and exact tolerance. Its input test passed. Recheck with `python -m pytest -p no:cacheprovider -q tests` using a running Linux Docker engine and a local alpine:latest image.
+
 **Prerequisites.** Your Phase 2 local gate passed.
 
 **Build.** Declare roles, allowed tools, budgets, task graph and code checks. Persist operation receipts for replay. Select paper, claim, accessible data and tolerance using scoped input fixtures.
