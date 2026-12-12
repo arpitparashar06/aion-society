@@ -20,6 +20,8 @@ The initial entries were recorded by Codex on 2026-12-09. â€œPlanning baselineâ€
 | D004 | 2026-12-09 | Architecture and release plan | Planning baseline | Deliver one bounded paper reproduction and one coding fixture. The paper tests evidence-backed execution and the coding fixture tests reuse of the kernel. | [Release scope](idea.md). |
 | D005 | 2026-12-09 | Project owner | Adopted | Keep person and agent decisions in this file and document data movement in a separate flow reference. | [Project data flow](flow.md). |
 
+| D006 | 2026-12-12 | Codex, Haragam Phase 1 | Adopted | Bind the kernel grant to the canonical request digest, permission, reservation and expiry. Exclude attempt number from the digest so a retry retains its operation identity. | [Phase evidence](implementation-haragam.md). |
+
 ## Decisions still needed
 
 | Decision | Owner | Needed by | Evidence to capture when decided |

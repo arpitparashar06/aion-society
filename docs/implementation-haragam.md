@@ -4,6 +4,8 @@ Advance independently when your local gate passes. Use contract fixtures for par
 
 ## Phase 1 · Define execution evidence
 
+**Gate evidence.** Passed on 2026-12-12. `python -m pytest -q tests/test_execution_contracts.py` accepted the scoped proposal and returned distinct invalid_schema, denied and incompatible_plugin failures. One test passed.
+
 **Prerequisites.** Read the release brief and shared contracts for your subsystem.
 
 **Build.** Specify manifest schema, capabilities, typed tool requests/results, resource accounting, validator outcomes and operation keys.
